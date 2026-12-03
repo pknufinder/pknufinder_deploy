@@ -9,7 +9,7 @@ from DB.database import create_auth_client, get_supabase_admin_client, clear_sup
 
 # OAuth 인증 후 리다이렉트 주소 설정
 def _get_redirect_url() -> str:
-    default_url = "http://localhost:8501"
+    default_url = "https://pknufinder.streamlit.app"
     try:
         if "supabase" in st.secrets:
             return st.secrets["supabase"].get("SUPABASE_REDIRECT_URL", default_url)
